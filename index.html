@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>クイズゲーム</title>
+</head>
+<body>
+  <div class="quiz-container">
+    <!-- Menu Screen -->
+    <div id="menuScreen" class="screen active">
+      <div class="title">クイズゲーム</div>
+      <div class="subtitle">カテゴリーを選択してください</div>
+      <div class="categories-grid" id="categoriesGrid"></div>
+    </div>
+
+    <!-- Difficulty Screen -->
+    <div id="difficultyScreen" class="screen">
+      <button class="back-btn" id="backBtn1">← 戻る</button>
+      <div class="difficulty-title" id="difficultyTitle"></div>
+      <div class="subtitle">難易度を選択してください</div>
+      <div class="difficulty-grid" id="difficultyGrid"></div>
+    </div>
+
+    <!-- Playing Screen -->
+    <div id="playingScreen" class="screen">
+      <div class="header" id="header"></div>
+      <div class="stats-bar" id="statsBar"></div>
+      <div id="comboContainer"></div>
+      <div class="question-box" id="questionBox"></div>
+      <div class="options" id="optionsContainer"></div>
+      <div id="nextButtonContainer"></div>
+    </div>
+
+    <!-- Result Screen -->
+    <div id="resultScreen" class="screen">
+      <div class="result-container">
+        <div class="result-icon" id="resultIcon"></div>
+        <div class="result-title" id="resultTitle"></div>
+        <div class="result-box">
+          <div class="result-score" id="resultScore"></div>
+          <div class="result-details" id="resultDetails"></div>
+        </div>
+        <div class="result-buttons">
+          <button class="result-btn menu-btn" id="menuBtn">メニューに戻る</button>
+          <button class="result-btn retry-btn" id="retryBtn">
+            <span>🔄</span>
+            もう一度挑戦
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
